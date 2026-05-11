@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Dray",
+    "age": 17,
+    "power": "Karate Kid",
+    "person_photo": "https://static01.nyt.com/images/2010/06/11/movies/11karatespan-1/KARATE-articleLarge.jpg?quality=75&auto=webp&disable=upscale"
+  },
+  {
+    "id": 2,
+    "name": "Karter",
+    "age": 27,
+    "power": "Rush Hour",
+    "person_photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3WGMzryrF1MLOlnXRx33wabRzuJgukDfRBg&s"
+  },
+  {
+    "id": 3,
+    "name": "Di Caprio",
+    "age": 19,
+    "power": "Titanic",
+    "person_photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl4oBhCrUWS-bpp-KRi504zvRluL2bee3gbw&s"
+  },
+  {
+    "id": 4,
+    "name": "Brad Pitt",
+    "age": 30,
+    "power": "F1"
+  }
+]
